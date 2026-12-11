@@ -1,15 +1,31 @@
+import { Moon, Sun } from 'lucide-react'
+import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import { useI18n } from '@/i18n/useI18n'
 import type { Locale } from '@/i18n/messages'
 
+const THEME_KEY = 'xiaowu_theme'
+
 export function SiteHeader() {
   const { locale, setLocale, t } = useI18n()
+  const [light, setLight] = useState(() => document.documentElement.classList.contains('light'))
+
+  const toggleTheme = () => {
+    const next = !light
+    setLight(next)
+    document.documentElement.classList.toggle('light', next)
+    try {
+      localStorage.setItem(THEME_KEY, next ? 'light' : 'dark')
+    } catch {
+      /* ignore */
+    }
+  }
 
   return (
     <header className="border-b border-white/[0.06] bg-surface-deep/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-5 sm:px-8">
         <Link to="/" className="group flex items-baseline gap-2">
-          <span className="font-display text-xl font-semibold tracking-tight text-[color:oklch(0.94_0.02_85)] transition-colors group-hover:text-gold-500">
+          <span className="font-display text-xl font-semibold tracking-tight text-heading transition-colors group-hover:text-gold-500">
             {t('nav.brand')}
           </span>
           <span className="hidden text-xs font-medium uppercase tracking-[0.22em] text-gray-500 sm:inline">
@@ -42,6 +58,15 @@ export function SiteHeader() {
             </a>
           </nav>
           <LanguageToggle locale={locale} setLocale={setLocale} t={t} />
+          <button
+            type="button"
+            onClick={toggleTheme}
+            aria-label={t('nav.themeAria')}
+            aria-pressed={light}
+            className="flex h-8 w-8 items-center justify-center rounded-full border border-gold-500/25 bg-black/45 text-gold-400 transition-colors hover:text-gold-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-500"
+          >
+            {light ? <Moon className="h-4 w-4" strokeWidth={1.8} aria-hidden /> : <Sun className="h-4 w-4" strokeWidth={1.8} aria-hidden />}
+          </button>
         </div>
       </div>
     </header>

@@ -52,7 +52,7 @@ export default function Home() {
               <p className="text-xs font-semibold uppercase tracking-[0.28em] text-gold-500/90">
                 {t('home.portfolioLabel')}
               </p>
-              <h1 className="mt-6 font-display text-5xl font-semibold leading-[1.05] text-[color:oklch(0.95_0.015_85)] sm:text-7xl">
+              <h1 className="mt-6 font-display text-5xl font-semibold leading-[1.05] text-heading sm:text-7xl">
                 {t('home.heroName')}
               </h1>
               <p className="mt-6 max-w-readable text-base leading-relaxed text-gray-400">
@@ -94,7 +94,7 @@ export default function Home() {
                         to={app.slug}
                         className="group block h-full rounded-2xl border border-gold-500/20 bg-surface p-7 shadow-[0_24px_80px_rgba(0,0,0,0.35)] transition duration-300 ease-out will-change-transform hover:-translate-y-1 hover:border-gold-400/55 hover:shadow-[0_28px_100px_rgba(0,0,0,0.45)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-500"
                       >
-                        <h3 className="font-display text-2xl text-[color:oklch(0.94_0.015_85)]">
+                        <h3 className="font-display text-2xl text-heading">
                           {title}
                         </h3>
                         <p className="mt-4 text-sm leading-relaxed text-gray-500">
@@ -130,7 +130,7 @@ export default function Home() {
               transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
               className="max-w-2xl"
             >
-              <h2 className="font-display text-2xl text-[color:oklch(0.94_0.015_85)] sm:text-3xl">
+              <h2 className="font-display text-2xl text-heading sm:text-3xl">
                 {t('home.aboutTitle')}
               </h2>
               <p className="mt-4 max-w-readable leading-relaxed text-gray-400">

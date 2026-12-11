@@ -33,6 +33,7 @@ export const messages = {
       langZh: '中文',
       langEn: 'English',
       langAria: '界面语言',
+      themeAria: '切换日间/夜间模式',
     },
     home: {
       portfolioLabel: '作品集',
@@ -83,6 +84,9 @@ export const messages = {
       sloganSub: 'Your daily path to JLPT mastery.',
       sloganHint:
         'KOGO 家族的一员：日语、韩语（KOGO TOPIK）、汉语（KOGO HSK）共享同一套学习引擎，学习数据支持 6 种界面语言。',
+      storyHeading: '为什么做 KOGO',
+      storyBody: '做 KOGO 前，我一直在找"学完就练"的日语工具：课时里直接嵌小题、按遗忘节奏复习、考试用同一套题型。找不到满意的，就自己写了一个。冒险地图负责推进度，训练场负责刷熟练度，营地负责积累与回顾——三个入口，同一份学习数据。',
+      storyChips: '冒险地图课程|课时内嵌小题|间隔复习|JLPT 专项与模拟|6 种界面语言|游客模式',
       featuresHeading: '为真实学习流程做的四件事',
       featuresSub:
         '功能来自我实际在用的应用：学习、练习、记忆、测验共用同一套内容与进度。',
@@ -112,6 +116,9 @@ export const messages = {
       sloganSub: 'Daily Korean, from first words to TOPIK.',
       sloganHint:
         'KOGO 家族的一员：与日语（KOGO）、汉语（KOGO HSK）共享同一套学习引擎。',
+      storyHeading: '为什么做 KOGO TOPIK',
+      storyBody: '学韩语最怕"看得懂、听不懂、写不出"。KOGO TOPIK 把它拆成每天一课：每日韩语一课一课推进，学完立刻做 TOPIK 同款题型的小测，错词自动进入间隔复习。与 KOGO（日语）共享同一套引擎，进度体系完全一致，换语言不用重新习惯。',
+      storyChips: '每日韩语一课|TOPIK 题型训练|间隔复习|6 种界面语言|游客模式|KOGO 家族同引擎',
       featuresHeading: '为真实学习流程做的四件事',
       featuresSub:
         '学习、练习、记忆、测验共用同一套内容与进度。',
@@ -137,6 +144,9 @@ export const messages = {
       sloganSub: 'From first characters to HSK.',
       sloganHint:
         'KOGO 家族的一员：与日语（KOGO）、韩语（KOGO TOPIK）共享同一套学习引擎。',
+      storyHeading: '为什么做 KOGO HSK',
+      storyBody: '对外汉语入门工具要么太教材、要么太劝退。KOGO HSK 按 HSK 单元推进，每个词都有拼音、释义和例句，学完立刻小测、即时反馈。它是 KOGO 家族最年轻的成员，与日语、韩语版共享同一套学习引擎——学过哪一门，这门就上手更快。',
+      storyChips: 'HSK 单元课程|拼音与例句|间隔复习|测验即时反馈|6 种界面语言|KOGO 家族同引擎',
       featuresHeading: '为真实学习流程做的四件事',
       featuresSub:
         '学习、练习、记忆、测验共用同一套内容与进度。',
@@ -161,6 +171,9 @@ export const messages = {
       sloganMain: '每一个值得记住的日子，都值得被好好追踪。',
       sloganSub: '倒数和累计，精确到小时，也不忘分享给在乎的人。',
       sloganHint: '不是日历，是时间的温度计。',
+      storyHeading: '为什么做 Time Age',
+      storyBody: '时间不只是截止日。Time Age 把每个值得记住的日子做成有温度的卡片：倒数或累计双向追踪，四种精度自由切换，渐变卡片一键分享。为家人、为旅行、为每一个小目标，把时间变成看得见的期待。',
+      storyChips: '倒数/累计双向|四种显示精度|渐变事件卡片|群组共享邀请|云同步|VIP 会员',
       featuresHeading: '四个让时间更有意义的功能',
       featuresSub:
         '来自我实际在用的倒数日应用：双向追踪、多精度显示、个性化卡片、群组共享。',
@@ -189,6 +202,9 @@ export const messages = {
       sloganMain: '拧下来，修回去，慢慢来。',
       sloganSub: '动脑排序的拧螺丝解谜，和一间等你修复的老车间。',
       sloganHint: '不赶时间，不逼你氪金，一关一关来。',
+      storyHeading: '为什么做 Screw Workshop',
+      storyBody: '一个下班后拧两颗螺丝就睡的游戏。没有广告、不氪金、没有体力限制——只有看清螺丝的遮挡关系、规划取出顺序的纯粹解谜。攒下的零件用来修复车间里的老机器，让放松有一点点成就。',
+      storyChips: '经典拧螺丝解谜|遮挡顺序策略|车间修复养成|每日任务|每日挑战|无广告压力',
       featuresHeading: '四个让人放松的玩法',
       featuresSub:
         '每一关都是一次小小的动脑：看清螺丝的遮挡关系，规划取出顺序。',
@@ -229,6 +245,7 @@ export const messages = {
       langZh: '中文',
       langEn: 'English',
       langAria: 'Interface language',
+      themeAria: 'Toggle light/dark mode',
     },
     home: {
       portfolioLabel: 'Portfolio',
@@ -281,6 +298,9 @@ export const messages = {
       sloganSub: 'Your daily path to JLPT mastery.',
       sloganHint:
         'Part of the KOGO family: Japanese, Korean (KOGO TOPIK), and Chinese (KOGO HSK) share one study engine, with study data in 6 interface languages.',
+      storyHeading: 'Why KOGO',
+      storyBody: 'Before building KOGO I kept looking for a Japanese app that practices right after teaching: micro-quizzes inside each lesson, review on a forgetting curve, and drills in the same format as the real exam. Not finding one, I built it. The adventure map drives progress, the training ground builds fluency, and the camp collects what you learned — three doors, one set of study data.',
+      storyChips: 'Adventure-map lessons|Micro-quizzes in lessons|Spaced review|JLPT drills and mocks|6 interface languages|Guest mode',
       featuresHeading: 'Four things built around real study loops',
       featuresSub:
         'These match the app I actually use: learn, practice, review, and quizzes share one content layer.',
@@ -310,6 +330,9 @@ export const messages = {
       sloganSub: 'Daily Korean, from first words to TOPIK.',
       sloganHint:
         'Part of the KOGO family: shares one study engine with KOGO (Japanese) and KOGO HSK (Chinese).',
+      storyHeading: 'Why KOGO TOPIK',
+      storyBody: 'The hardest part of learning Korean is reading fine but not writing or hearing. KOGO TOPIK breaks it into one lesson a day: study daily Korean step by step, quiz immediately with real TOPIK question types, and send mistakes straight into spaced review. It shares the KOGO engine, so the progress system feels instantly familiar.',
+      storyChips: 'A daily Korean lesson|TOPIK-style training|Spaced review|6 interface languages|Guest mode|One engine across KOGO',
       featuresHeading: 'Four things built around real study loops',
       featuresSub:
         'Learn, practice, review, and quizzes share one content layer.',
@@ -335,6 +358,9 @@ export const messages = {
       sloganSub: 'From first characters to HSK.',
       sloganHint:
         'Part of the KOGO family: shares one study engine with KOGO (Japanese) and KOGO TOPIK (Korean).',
+      storyHeading: 'Why KOGO HSK',
+      storyBody: 'Beginner Chinese tools tend to be either textbook-dry or overwhelming. KOGO HSK moves unit by unit through HSK, giving every word pinyin, meaning and an example sentence, then an instant mini-quiz after each lesson. It is the youngest member of the KOGO family and shares the same study engine as the Japanese and Korean apps.',
+      storyChips: 'HSK unit courses|Pinyin and example sentences|Spaced review|Instant quiz feedback|6 interface languages|One engine across KOGO',
       featuresHeading: 'Four things built around real study loops',
       featuresSub:
         'Learn, practice, review, and quizzes share one content layer.',
@@ -359,6 +385,9 @@ export const messages = {
       sloganMain: 'Every day worth remembering deserves proper tracking.',
       sloganSub: 'Count down or count up, precise to the hour, and share with those who matter.',
       sloganHint: 'Not a calendar — a thermometer for time.',
+      storyHeading: 'Why Time Age',
+      storyBody: 'Time is more than deadlines. Time Age turns every day worth remembering into a card with warmth: count down or count up in both directions, four precision modes, and one-tap sharing of gradient cards. For family, for trips, for every small goal — make time something you can see coming.',
+      storyChips: 'Countdown & count-up|Four precision modes|Gradient event cards|Group sharing and invites|Cloud sync|VIP membership',
       featuresHeading: 'Four features that make time more meaningful',
       featuresSub:
         'From the countdown app I actually use: bi-directional tracking, multi-precision display, personalized cards, and group sharing.',
@@ -387,6 +416,9 @@ export const messages = {
       sloganMain: 'Unscrew, restore, take it slow.',
       sloganSub: 'Screw puzzles that make you think, and a workshop waiting to be restored.',
       sloganHint: 'No timers, no pressure — one level at a time.',
+      storyHeading: 'Why Screw Workshop',
+      storyBody: 'A game for unscrewing two screws after work and going to bed. No ads, no pay-to-win, no energy limits — just pure puzzles: read how the screws overlap, plan the order to pull them. Collected parts go into restoring the old machines in your workshop, so relaxing comes with a little achievement.',
+      storyChips: 'Classic screw puzzles|Overlap-order strategy|Workshop restoration|Daily tasks|Daily challenge|No ads, no pressure',
       featuresHeading: 'Four ways to unwind',
       featuresSub:
         'Every level is a small brain teaser: read how the plates overlap, plan the removal order.',

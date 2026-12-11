@@ -43,3 +43,58 @@ body {
   position: relative;
   z-index: 1;
 }
+
+/* Page-level heading color (dark default; overridden in light) */
+.text-heading {
+  color: oklch(0.94 0.015 85);
+}
+
+/* ---------- Light theme (default: dark) ---------- */
+html.light {
+  color-scheme: light;
+}
+html.light body {
+  background-color: #f6f2e7;
+  color: #57503f;
+}
+html.light .text-heading {
+  color: #2f2a1c;
+}
+
+/* Warm ink text */
+html.light .text-gray-300 { color: #443d2f; }
+html.light .text-gray-400 { color: #565040; }
+html.light .text-gray-500 { color: #6c6350; }
+html.light .hover\:text-gray-300:hover { color: #443d2f; }
+
+/* Gold darkens for contrast on paper */
+html.light .text-gold-400 { color: #9a7a1f; }
+html.light .text-gold-500 { color: #8a6c22; }
+html.light .text-gold-500\/90 { color: #8a6c22; }
+html.light .text-gold-500\/95 { color: #8a6c22; }
+html.light .bg-gold-500\/20 { background-color: rgba(138, 108, 34, 0.14); }
+
+/* Surfaces become paper (PhoneMockup gradients untouched: dark device bezel) */
+html.light .bg-surface { background-color: #fbf8f0; }
+html.light .bg-surface\/80 { background-color: rgba(251, 248, 240, 0.9); }
+html.light .bg-surface-deep { background-color: #efe9d8; }
+html.light .bg-surface-deep\/90 { background-color: rgba(239, 233, 216, 0.92); }
+
+/* Page-level dark washes become warm tints (PhoneMockup 40/55/70/75 overlays stay dark) */
+html.light .bg-black\/15 { background-color: rgba(138, 124, 80, 0.08); }
+html.light .bg-black\/20 { background-color: rgba(138, 124, 80, 0.1); }
+html.light .bg-black\/35 { background-color: rgba(138, 124, 80, 0.1); }
+html.light .bg-black\/45 { background-color: rgba(138, 124, 80, 0.1); }
+
+/* Hairlines: white-on-dark → warm dark-on-paper; gold borders get warmer */
+html.light [class*='border-white/'] { border-color: rgba(76, 64, 38, 0.14); }
+html.light [class*='border-gold-'] { border-color: rgba(138, 108, 34, 0.35); }
+
+/* Softer gold wash on paper */
+html.light .gold-ambient::before {
+  background: radial-gradient(
+    ellipse 70% 60% at 50% 0%,
+    rgba(212, 175, 55, 0.1) 0%,
+    transparent 70%
+  );
+}

@@ -2,6 +2,7 @@ import { motion } from 'framer-motion'
 import { BookOpen, Brain, ListChecks, Timer } from 'lucide-react'
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
+import { AppStory } from '@/components/AppStory'
 import { PhoneMockup } from '@/components/PhoneMockup'
 import { SiteFooter } from '@/components/SiteFooter'
 import { SiteHeader } from '@/components/SiteHeader'
@@ -99,7 +100,7 @@ export default function AppDetail({ variant }: { variant: KogoVariant }) {
                 initial={{ opacity: 0, y: 18 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, ease: sectionEase, delay: 0.1 }}
-                className="mt-5 font-display text-4xl font-semibold leading-[1.08] text-[color:oklch(0.95_0.015_85)] sm:text-5xl lg:text-[3.15rem]"
+                className="mt-5 font-display text-4xl font-semibold leading-[1.08] text-heading sm:text-5xl lg:text-[3.15rem]"
               >
                 {t(k('heroName'))}
               </motion.h1>
@@ -107,7 +108,7 @@ export default function AppDetail({ variant }: { variant: KogoVariant }) {
                 initial={{ opacity: 0, y: 18 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, ease: sectionEase, delay: 0.14 }}
-                className="mt-8 max-w-readable font-display text-xl font-medium leading-snug text-[color:oklch(0.94_0.02_85)] sm:text-2xl"
+                className="mt-8 max-w-readable font-display text-xl font-medium leading-snug text-heading sm:text-2xl"
               >
                 {t(k('sloganMain'))}
               </motion.p>
@@ -157,6 +158,8 @@ export default function AppDetail({ variant }: { variant: KogoVariant }) {
           </div>
         </section>
 
+        <AppStory prefix={v.prefix} />
+
         <section className="border-t border-white/[0.05] bg-black/15 py-20">
           <div className="mx-auto max-w-6xl px-6 sm:px-8">
             <motion.div
@@ -166,7 +169,7 @@ export default function AppDetail({ variant }: { variant: KogoVariant }) {
               transition={{ duration: 0.55, ease: sectionEase }}
               className="max-w-xl"
             >
-              <h2 className="font-display text-2xl text-[color:oklch(0.94_0.015_85)] sm:text-3xl">
+              <h2 className="font-display text-2xl text-heading sm:text-3xl">
                 {t(k('featuresHeading'))}
               </h2>
               <p className="mt-4 text-gray-400 leading-relaxed">{t(k('featuresSub'))}</p>
@@ -189,7 +192,7 @@ export default function AppDetail({ variant }: { variant: KogoVariant }) {
                     <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-gold-500/40 bg-black/35 text-gold-500">
                       <Icon className="h-5 w-5" strokeWidth={1.35} aria-hidden />
                     </div>
-                    <h3 className="mt-6 font-display text-xl text-[color:oklch(0.94_0.015_85)]">
+                    <h3 className="mt-6 font-display text-xl text-heading">
                       {t(k(titleKey))}
                     </h3>
                     <p className="mt-3 text-sm leading-relaxed text-gray-500">{t(k(bodyKey))}</p>

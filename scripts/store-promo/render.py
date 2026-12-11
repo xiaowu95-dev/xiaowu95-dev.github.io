@@ -193,26 +193,44 @@ html, body { width: 1024px; height: 500px; overflow: hidden; }
   display: flex;
   align-items: center;
   gap: 48px;
-  padding: 0 88px 0 72px;
+  padding: 0 72px 0 64px;
 }
+.left { flex: 1; min-width: 0; }
 .icon {
-  width: 240px;
-  height: 240px;
-  border-radius: 54px;
-  box-shadow: 0 24px 60px rgba(0,0,0,0.18);
-  flex-shrink: 0;
+  width: 104px;
+  height: 104px;
+  border-radius: 26px;
+  box-shadow: 0 16px 40px rgba(0,0,0,0.16);
 }
 .name {
-  font-size: 66px;
+  margin-top: 22px;
+  font-size: 58px;
   font-weight: 700;
   letter-spacing: -0.01em;
-  line-height: 1.08;
+  line-height: 1.05;
 }
 .tagline {
-  margin-top: 16px;
-  font-size: 30px;
+  margin-top: 12px;
+  font-size: 26px;
   font-weight: 600;
 }
+.phones {
+  position: relative;
+  width: 470px;
+  height: 500px;
+  flex-shrink: 0;
+}
+.phones img {
+  position: absolute;
+  top: 30px;
+  height: 440px;
+  width: auto;
+  border-radius: 26px;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.28);
+}
+.phones img:nth-child(1) { left: -10px; transform: rotate(-8deg) translateY(12px); z-index: 1; }
+.phones img:nth-child(2) { left: 112px; transform: rotate(1deg); z-index: 2; }
+.phones img:nth-child(3) { left: 228px; transform: rotate(8deg) translateY(12px); z-index: 3; }
 .kogo {
   background:
     radial-gradient(700px 420px at 100% 0%, rgba(31,31,29,0.06), transparent 60%),
@@ -262,7 +280,8 @@ def page(app: str, name: str, kicker: str, title: str, sub: str, focus: str) -> 
 """
 
 
-def feature_page(slug: str, name: str, tagline: str, theme: str) -> str:
+def feature_page(slug: str, name: str, tagline: str, theme: str, shots: list[str]) -> str:
+    imgs = "".join(f'<img src="/raw/{slug}/{html.escape(s)}" alt="">' for s in shots)
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -271,11 +290,12 @@ def feature_page(slug: str, name: str, tagline: str, theme: str) -> str:
 </head>
 <body>
   <section class="banner {theme}">
-    <img class="icon" src="/icons/{slug}.png" alt="">
-    <div>
+    <div class="left">
+      <img class="icon" src="/icons/{slug}.png" alt="">
       <p class="name">{html.escape(name)}</p>
       <p class="tagline">{html.escape(tagline)}</p>
     </div>
+    <div class="phones">{imgs}</div>
   </section>
 </body>
 </html>
@@ -344,7 +364,8 @@ def main() -> None:
         # feature graphic
         name, tagline, theme = FEATURE[app]
         ffile = f"{app}-feature.html"
-        (frames / ffile).write_text(feature_page(app, name, tagline, theme), encoding="utf-8")
+        shots = [s[0] for s in slides[:3]]
+        (frames / ffile).write_text(feature_page(app, name, tagline, theme, shots), encoding="utf-8")
         jobs.append((f"/frames/{ffile}", OUT / app / "feature-graphic.jpg"))
 
     httpd, port = serve(web)

@@ -12,6 +12,13 @@
       rel="stylesheet"
     />
     <title>Xiaowu Dev · 作品</title>
+    <script>
+      // Apply stored theme before first paint (default: dark)
+      try {
+        if (localStorage.getItem('xiaowu_theme') === 'light')
+          document.documentElement.classList.add('light')
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>
