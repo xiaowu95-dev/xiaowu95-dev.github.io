@@ -6,9 +6,17 @@ import { PhoneMockup } from '@/components/PhoneMockup'
 import { SiteFooter } from '@/components/SiteFooter'
 import { SiteHeader } from '@/components/SiteHeader'
 import { SplitDownloadButton } from '@/components/SplitDownloadButton'
-import { KOGO_ANDROID_STORE_URL, KOGO_APP_VERSION } from '@/config/kogoStores'
+import {
+  KOGO_ANDROID_STORE_URL,
+  KOGO_APP_VERSION,
+  KOGO_HSK_ANDROID_STORE_URL,
+  KOGO_HSK_APP_VERSION,
+  KOGO_TOPIK_ANDROID_STORE_URL,
+  KOGO_TOPIK_APP_VERSION,
+} from '@/config/kogoStores'
 import { getMessage } from '@/i18n/messages'
 import { useI18n } from '@/i18n/useI18n'
+import { appImageUrls } from '@/lib/appImages'
 
 const featureDefs = [
   { id: 'course' as const, icon: BookOpen },
@@ -17,24 +25,49 @@ const featureDefs = [
   { id: 'rhythm' as const, icon: Timer },
 ]
 
+const VARIANTS = {
+  japanese: {
+    prefix: 'kogo',
+    slug: 'kogo-japanese',
+    storeUrl: KOGO_ANDROID_STORE_URL,
+    version: KOGO_APP_VERSION,
+  },
+  topik: {
+    prefix: 'kogoTopik',
+    slug: 'kogo-topik',
+    storeUrl: KOGO_TOPIK_ANDROID_STORE_URL,
+    version: KOGO_TOPIK_APP_VERSION,
+  },
+  hsk: {
+    prefix: 'kogoHsk',
+    slug: 'kogo-hsk',
+    storeUrl: KOGO_HSK_ANDROID_STORE_URL,
+    version: KOGO_HSK_APP_VERSION,
+  },
+} as const
+
+export type KogoVariant = keyof typeof VARIANTS
+
 const FEATURE_KEYS: Record<(typeof featureDefs)[number]['id'], readonly [string, string]> = {
-  course: ['kogo.featureCourseTitle', 'kogo.featureCourseBody'],
-  review: ['kogo.featureReviewTitle', 'kogo.featureReviewBody'],
-  practice: ['kogo.featurePracticeTitle', 'kogo.featurePracticeBody'],
-  rhythm: ['kogo.featureRhythmTitle', 'kogo.featureRhythmBody'],
+  course: ['featureCourseTitle', 'featureCourseBody'],
+  review: ['featureReviewTitle', 'featureReviewBody'],
+  practice: ['featurePracticeTitle', 'featurePracticeBody'],
+  rhythm: ['featureRhythmTitle', 'featureRhythmBody'],
 }
 
 const sectionEase = [0.22, 1, 0.36, 1] as const
 
-export default function AppDetail() {
+export default function AppDetail({ variant }: { variant: KogoVariant }) {
   const { locale, t } = useI18n()
+  const v = VARIANTS[variant]
+  const k = (key: string) => `${v.prefix}.${key}`
 
   useEffect(() => {
-    document.title = t('kogo.pageTitle')
+    document.title = t(k('pageTitle'))
     return () => {
       document.title = getMessage(locale, 'documentTitle')
     }
-  }, [locale, t])
+  }, [locale, t, k])
 
   return (
     <div className="gold-ambient flex min-h-screen flex-col">
@@ -48,7 +81,7 @@ export default function AppDetail() {
             className="text-sm text-gray-500"
           >
             <Link to="/" className="text-gold-500/90 transition-colors hover:text-gold-400">
-              {t('kogo.back')}
+              {t(k('back'))}
             </Link>
           </motion.p>
 
@@ -60,7 +93,7 @@ export default function AppDetail() {
                 transition={{ duration: 0.5, ease: sectionEase, delay: 0.05 }}
                 className="text-xs font-semibold uppercase tracking-[0.3em] text-gold-500/90"
               >
-                {t('kogo.rangeTag')}
+                {t(k('rangeTag'))}
               </motion.p>
               <motion.h1
                 initial={{ opacity: 0, y: 18 }}
@@ -68,7 +101,7 @@ export default function AppDetail() {
                 transition={{ duration: 0.6, ease: sectionEase, delay: 0.1 }}
                 className="mt-5 font-display text-4xl font-semibold leading-[1.08] text-[color:oklch(0.95_0.015_85)] sm:text-5xl lg:text-[3.15rem]"
               >
-                {t('kogo.heroName')}
+                {t(k('heroName'))}
               </motion.h1>
               <motion.p
                 initial={{ opacity: 0, y: 18 }}
@@ -76,7 +109,7 @@ export default function AppDetail() {
                 transition={{ duration: 0.6, ease: sectionEase, delay: 0.14 }}
                 className="mt-8 max-w-readable font-display text-xl font-medium leading-snug text-[color:oklch(0.94_0.02_85)] sm:text-2xl"
               >
-                {t('kogo.sloganMain')}
+                {t(k('sloganMain'))}
               </motion.p>
               <motion.p
                 initial={{ opacity: 0, y: 18 }}
@@ -84,7 +117,7 @@ export default function AppDetail() {
                 transition={{ duration: 0.6, ease: sectionEase, delay: 0.18 }}
                 className="mt-2 max-w-readable text-base leading-relaxed text-gold-500/95 sm:text-lg"
               >
-                {t('kogo.sloganSub')}
+                {t(k('sloganSub'))}
               </motion.p>
               <motion.p
                 initial={{ opacity: 0, y: 18 }}
@@ -92,7 +125,7 @@ export default function AppDetail() {
                 transition={{ duration: 0.6, ease: sectionEase, delay: 0.21 }}
                 className="mt-4 max-w-readable text-sm leading-relaxed text-gray-500"
               >
-                {t('kogo.sloganHint')}
+                {t(k('sloganHint'))}
               </motion.p>
 
               <motion.div
@@ -110,13 +143,17 @@ export default function AppDetail() {
                 <SplitDownloadButton
                   titleKey="kogo.storeAndroidTitle"
                   versionKey="kogo.storeAndroidVersion"
-                  version={KOGO_APP_VERSION}
-                  primaryUrl={KOGO_ANDROID_STORE_URL}
+                  version={v.version}
+                  primaryUrl={v.storeUrl}
                 />
               </motion.div>
             </div>
 
-            <PhoneMockup className="lg:justify-self-end" />
+            <PhoneMockup
+              className="lg:justify-self-end"
+              images={appImageUrls(v.slug)}
+              appLabel={t(k('heroName'))}
+            />
           </div>
         </section>
 
@@ -130,9 +167,9 @@ export default function AppDetail() {
               className="max-w-xl"
             >
               <h2 className="font-display text-2xl text-[color:oklch(0.94_0.015_85)] sm:text-3xl">
-                {t('kogo.featuresHeading')}
+                {t(k('featuresHeading'))}
               </h2>
-              <p className="mt-4 text-gray-400 leading-relaxed">{t('kogo.featuresSub')}</p>
+              <p className="mt-4 text-gray-400 leading-relaxed">{t(k('featuresSub'))}</p>
             </motion.div>
 
             <div className="mt-14 grid gap-8 sm:grid-cols-2">
@@ -153,9 +190,9 @@ export default function AppDetail() {
                       <Icon className="h-5 w-5" strokeWidth={1.35} aria-hidden />
                     </div>
                     <h3 className="mt-6 font-display text-xl text-[color:oklch(0.94_0.015_85)]">
-                      {t(titleKey)}
+                      {t(k(titleKey))}
                     </h3>
-                    <p className="mt-3 text-sm leading-relaxed text-gray-500">{t(bodyKey)}</p>
+                    <p className="mt-3 text-sm leading-relaxed text-gray-500">{t(k(bodyKey))}</p>
                   </motion.article>
                 )
               })}

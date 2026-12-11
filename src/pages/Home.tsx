@@ -23,7 +23,10 @@ const rise = {
 
 const appDefs = [
   { id: 'kogo' as const, slug: '/app/kogo' },
+  { id: 'kogoTopik' as const, slug: '/app/kogo-topik' },
+  { id: 'kogoHsk' as const, slug: '/app/kogo-hsk' },
   { id: 'timeAge' as const, slug: '/app/time-age' },
+  { id: 'screwWorkshop' as const, slug: '/app/screw-workshop' },
 ]
 
 export default function Home() {

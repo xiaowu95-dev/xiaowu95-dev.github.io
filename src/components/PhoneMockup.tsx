@@ -15,11 +15,11 @@ const swipeEase = [0.22, 1, 0.36, 1] as const
 
 /**
  * Floating phone frame with gold-trimmed bezel; screen shows a screenshot carousel
- * from `public/images/<app>/<locale>/`, otherwise placeholder copy.
+ * from `public/images/<app>/`, otherwise placeholder copy.
  */
 export function PhoneMockup({ className = '', images, appLabel }: PhoneMockupProps) {
-  const { locale, t } = useI18n()
-  const slides = images ?? appImageUrls('kogo', locale)
+  const { t } = useI18n()
+  const slides = images ?? appImageUrls('kogo-japanese')
   const [index, setIndex] = useState(0)
   const count = slides.length
 
@@ -67,11 +67,11 @@ export function PhoneMockup({ className = '', images, appLabel }: PhoneMockupPro
                       src={slides[index]}
                       alt=""
                       onError={(e) => {
-                        // ponytail: per-<img> locale fallback; if a locale dir is missing, show zh
+                        // ponytail: per-<img> fallback; if a poster is missing, hide quietly
                         const img = e.currentTarget
                         if (img.dataset.fb !== '1') {
                           img.dataset.fb = '1'
-                          img.src = img.src.replace('/en/', '/zh/')
+                          img.style.visibility = 'hidden'
                         }
                       }}
                       initial={{ opacity: 0 }}

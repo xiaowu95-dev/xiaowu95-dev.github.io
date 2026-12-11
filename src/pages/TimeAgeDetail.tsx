@@ -117,7 +117,7 @@ export default function TimeAgeDetail() {
               </motion.div>
             </div>
 
-            <PhoneMockup className="lg:justify-self-end" images={appImageUrls('time_age', locale)} appLabel={t('timeAge.heroName')} />
+            <PhoneMockup className="lg:justify-self-end" images={appImageUrls('time-age')} appLabel={t('timeAge.heroName')} />
           </div>
         </section>
 

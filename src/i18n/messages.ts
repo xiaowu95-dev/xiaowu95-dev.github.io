@@ -51,25 +51,41 @@ export const messages = {
     },
     apps: {
       kogo: {
-        title: 'Kogo（コゴ）',
-        subtitle: '走好学日语的每一步：跟着教材节奏，科学温故知新，还有 JLPT 实战模考。你想在日语路上实现的一切，有这一个 App 陪着就够了。',
+        title: 'KOGO（コゴ）· 日语',
+        subtitle:
+          'KOGO 日语：冒险地图式课程、间隔复习与实战测验。KOGO 家族共享同一套学习引擎，学习数据支持 6 种界面语言。',
+      },
+      kogoTopik: {
+        title: 'KOGO TOPIK · 韩语',
+        subtitle:
+          'KOGO 韩语：为 TOPIK 打底，词汇语法一天一课，学习数据支持 6 种界面语言。',
+      },
+      kogoHsk: {
+        title: 'KOGO HSK · 汉语',
+        subtitle:
+          'KOGO 汉语：HSK 单元式课程，拼音、例句一步到位，学习数据支持 6 种界面语言。',
       },
       timeAge: {
         title: 'Time Age',
         subtitle: '倒数日与纪念日：双向时间追踪，支持精确到小时、年月日，还能和伙伴共享事件。',
       },
+      screwWorkshop: {
+        title: 'Screw Workshop',
+        subtitle: '拧螺丝解谜 + 车间修复：动脑排序，放松心情，每天一关。',
+      },
     },
     kogo: {
-      pageTitle: 'Kogo（コゴ）· 日语学习',
+      pageTitle: 'KOGO（コゴ）· 日语学习',
       back: '← 返回首页',
-      rangeTag: 'JLPT · 教材 · 复习',
+      rangeTag: 'JLPT · 课程 · 复习',
       heroName: 'Kogo（コゴ）',
       sloganMain: 'Learn Japanese, step by step.',
       sloganSub: 'Your daily path to JLPT mastery.',
-      sloganHint: '我们强调日积月累的节奏，而不是一夜速成的承诺。',
+      sloganHint:
+        'KOGO 家族的一员：日语、韩语（KOGO TOPIK）、汉语（KOGO HSK）共享同一套学习引擎，学习数据支持 6 种界面语言。',
       featuresHeading: '为真实学习流程做的四件事',
       featuresSub:
-        '功能来自我实际在写的应用：学习、练习、记忆、模考共用同一套内容与进度。',
+        '功能来自我实际在用的应用：学习、练习、记忆、测验共用同一套内容与进度。',
       featureCourseTitle: '课程式学习',
       featureCourseBody:
         '按教材节奏推进，课时里嵌小题，学完即练。',
@@ -79,13 +95,63 @@ export const messages = {
       featurePracticeTitle: '练习与模拟考',
       featurePracticeBody:
         'JLPT 向专项训练与整套模拟卷，计时与题量尽量贴近正式参考，减少临场陌生感。',
-      featureRhythmTitle: '日常节奏',
+      featureRhythmTitle: '多语言学习数据',
       featureRhythmBody:
-        '今日任务、连击与短时节奏练习，适合通勤和睡前的碎片时间，不把学习变成负担。',
+        '界面支持中文、英语、日语、印尼语、缅甸语、越南语 6 种语言，随时切换。',
       storeIosTitle: 'iOS 下载',
       storeIosVersion: '最新版本：{{v}}',
       storeAndroidTitle: 'Android 下载',
       storeAndroidVersion: '最新版本：{{v}}',
+    },
+    kogoTopik: {
+      pageTitle: 'KOGO TOPIK · 韩语学习',
+      back: '← 返回首页',
+      rangeTag: 'TOPIK · 课程 · 复习',
+      heroName: 'KOGO TOPIK',
+      sloganMain: 'Learn Korean, step by step.',
+      sloganSub: 'Daily Korean, from first words to TOPIK.',
+      sloganHint:
+        'KOGO 家族的一员：与日语（KOGO）、汉语（KOGO HSK）共享同一套学习引擎。',
+      featuresHeading: '为真实学习流程做的四件事',
+      featuresSub:
+        '学习、练习、记忆、测验共用同一套内容与进度。',
+      featureCourseTitle: '课程式学习',
+      featureCourseBody:
+        '每日韩语一课一课推进，课时里嵌小题，学完即练。',
+      featureReviewTitle: '记忆与复习',
+      featureReviewBody:
+        '间隔复习调度复习队列，把词汇和语法从短期练回长期。',
+      featurePracticeTitle: '练习与测验',
+      featurePracticeBody:
+        'TOPIK 向专项训练，计时与题量贴近正式参考，减少临场陌生感。',
+      featureRhythmTitle: '多语言学习数据',
+      featureRhythmBody:
+        '界面支持中文、英语、日语、印尼语、缅甸语、越南语 6 种语言，随时切换。',
+    },
+    kogoHsk: {
+      pageTitle: 'KOGO HSK · 汉语学习',
+      back: '← 返回首页',
+      rangeTag: 'HSK · 课程 · 复习',
+      heroName: 'KOGO HSK',
+      sloganMain: 'Learn Chinese, step by step.',
+      sloganSub: 'From first characters to HSK.',
+      sloganHint:
+        'KOGO 家族的一员：与日语（KOGO）、韩语（KOGO TOPIK）共享同一套学习引擎。',
+      featuresHeading: '为真实学习流程做的四件事',
+      featuresSub:
+        '学习、练习、记忆、测验共用同一套内容与进度。',
+      featureCourseTitle: '单元式课程',
+      featureCourseBody:
+        'HSK 单元一课一课推进，拼音、释义与例句一步到位。',
+      featureReviewTitle: '记忆与复习',
+      featureReviewBody:
+        '间隔复习调度复习队列，把汉字和词汇从短期练回长期。',
+      featurePracticeTitle: '练习与测验',
+      featurePracticeBody:
+        'HSK 向专项训练，计时与题量贴近正式参考。',
+      featureRhythmTitle: '多语言学习数据',
+      featureRhythmBody:
+        '界面支持英语、日语、韩语、马来语、泰语、越南语 6 种语言，随时切换。',
     },
     timeAge: {
       pageTitle: '时光 Age · 倒数日',
@@ -110,6 +176,30 @@ export const messages = {
       feature4Title: '群组共享',
       feature4Body:
         '和伙伴共享倒数事件，创建群组、邀请加入，一起期待重要时刻。',
+      storeIosTitle: 'iOS 下载',
+      storeIosVersion: '最新版本：{{v}}',
+      storeAndroidTitle: 'Android 下载',
+      storeAndroidVersion: '最新版本：{{v}}',
+    },
+    screwWorkshop: {
+      pageTitle: 'Screw Workshop · 拧螺丝解谜',
+      back: '← 返回首页',
+      rangeTag: '解谜 · 修复 · 放松',
+      heroName: 'Screw Workshop',
+      sloganMain: '拧下来，修回去，慢慢来。',
+      sloganSub: '动脑排序的拧螺丝解谜，和一间等你修复的老车间。',
+      sloganHint: '不赶时间，不逼你氪金，一关一关来。',
+      featuresHeading: '四个让人放松的玩法',
+      featuresSub:
+        '每一关都是一次小小的动脑：看清螺丝的遮挡关系，规划取出顺序。',
+      feature1Title: '经典拧螺丝解谜',
+      feature1Body: '从木工区到大师车间，难度一步步上来。',
+      feature2Title: '顺序即策略',
+      feature2Body: '先拧哪颗、后拧哪颗，每一步都影响整个棋盘。',
+      feature3Title: '修复老机器',
+      feature3Body: '过关攒零件，把老风扇、老座钟一件件修回来。',
+      feature4Title: '每日任务与挑战',
+      feature4Body: '每天新目标、每日一关，轻松打卡。',
       storeIosTitle: 'iOS 下载',
       storeIosVersion: '最新版本：{{v}}',
       storeAndroidTitle: 'Android 下载',
@@ -157,43 +247,109 @@ export const messages = {
     },
     apps: {
       kogo: {
-        title: 'Kogo（コゴ）',
+        title: 'KOGO — Japanese',
         subtitle:
-          'Take Japanese one step at a time: follow your textbook\'s pace, review scientifically, and ace the JLPT with real mock exams. Everything you need on your Japanese journey—all in one place, right by your side.',
+          'Adventure-based Japanese study with spaced review and quizzes. Part of the KOGO family — study data in 6 interface languages.',
+      },
+      kogoTopik: {
+        title: 'KOGO TOPIK — Korean',
+        subtitle:
+          'Korean study, one lesson a day, built for TOPIK. Study data in 6 interface languages.',
+      },
+      kogoHsk: {
+        title: 'KOGO HSK — Chinese',
+        subtitle:
+          'Chinese study from first characters to HSK, with pinyin and examples. Study data in 6 interface languages.',
       },
       timeAge: {
         title: 'Time Age',
         subtitle:
           'Countdown and anniversary tracker with bi-directional time tracking, precision modes, and group sharing.',
       },
+      screwWorkshop: {
+        title: 'Screw Workshop',
+        subtitle:
+          'Screw puzzles and workshop restoration — plan the order, relax your mind.',
+      },
     },
     kogo: {
-      pageTitle: 'Kogo（コゴ）· Japanese study',
+      pageTitle: 'KOGO · Japanese study',
       back: '← Home',
       rangeTag: 'JLPT · Course · Review',
       heroName: 'Kogo（コゴ）',
       sloganMain: 'Learn Japanese, step by step.',
       sloganSub: 'Your daily path to JLPT mastery.',
-      sloganHint: 'We emphasize steady, daily progress, not overnight promises.',
+      sloganHint:
+        'Part of the KOGO family: Japanese, Korean (KOGO TOPIK), and Chinese (KOGO HSK) share one study engine, with study data in 6 interface languages.',
       featuresHeading: 'Four things built around real study loops',
       featuresSub:
-        'These match the app I am building: learn, practice, review, and mock exams share one content layer.',
+        'These match the app I actually use: learn, practice, review, and quizzes share one content layer.',
       featureCourseTitle: 'Structured lessons',
       featureCourseBody:
-        'Progress by textbook-style units (current path: Shin Nihongo Beginner I, N5 goals), with micro-quizzes inside each lesson.',
+        'Progress along the adventure map one lesson at a time, with micro-quizzes inside each lesson.',
       featureReviewTitle: 'Memory and review',
       featureReviewBody:
         'Spaced scheduling drives the review queue so vocabulary and grammar move toward long-term recall.',
       featurePracticeTitle: 'Drills and mock exams',
       featurePracticeBody:
         'JLPT-style section practice and full timed papers sized closer to official references, so the room feels familiar earlier.',
-      featureRhythmTitle: 'Daily rhythm',
+      featureRhythmTitle: 'Study data in 6 languages',
       featureRhythmBody:
-        'Today tasks, streaks, and short rhythm sessions for commutes and bedtime fragments without turning study into guilt.',
+        'Interface in Chinese, English, Japanese, Indonesian, Burmese, and Vietnamese — switch anytime.',
       storeIosTitle: 'iOS download',
       storeIosVersion: 'Latest version: {{v}}',
       storeAndroidTitle: 'Android download',
       storeAndroidVersion: 'Latest version: {{v}}',
+    },
+    kogoTopik: {
+      pageTitle: 'KOGO TOPIK · Korean study',
+      back: '← Home',
+      rangeTag: 'TOPIK · Course · Review',
+      heroName: 'KOGO TOPIK',
+      sloganMain: 'Learn Korean, step by step.',
+      sloganSub: 'Daily Korean, from first words to TOPIK.',
+      sloganHint:
+        'Part of the KOGO family: shares one study engine with KOGO (Japanese) and KOGO HSK (Chinese).',
+      featuresHeading: 'Four things built around real study loops',
+      featuresSub:
+        'Learn, practice, review, and quizzes share one content layer.',
+      featureCourseTitle: 'Structured lessons',
+      featureCourseBody:
+        'Daily Korean lessons along the adventure map, with micro-quizzes inside each lesson.',
+      featureReviewTitle: 'Memory and review',
+      featureReviewBody:
+        'Spaced scheduling drives the review queue so vocabulary and grammar move toward long-term recall.',
+      featurePracticeTitle: 'Drills and mock exams',
+      featurePracticeBody:
+        'TOPIK-style section practice timed closer to the real reference.',
+      featureRhythmTitle: 'Study data in 6 languages',
+      featureRhythmBody:
+        'Interface in Chinese, English, Japanese, Indonesian, Burmese, and Vietnamese — switch anytime.',
+    },
+    kogoHsk: {
+      pageTitle: 'KOGO HSK · Chinese study',
+      back: '← Home',
+      rangeTag: 'HSK · Course · Review',
+      heroName: 'KOGO HSK',
+      sloganMain: 'Learn Chinese, step by step.',
+      sloganSub: 'From first characters to HSK.',
+      sloganHint:
+        'Part of the KOGO family: shares one study engine with KOGO (Japanese) and KOGO TOPIK (Korean).',
+      featuresHeading: 'Four things built around real study loops',
+      featuresSub:
+        'Learn, practice, review, and quizzes share one content layer.',
+      featureCourseTitle: 'Unit-based lessons',
+      featureCourseBody:
+        'HSK units one lesson at a time, with pinyin, meaning, and example sentences built in.',
+      featureReviewTitle: 'Memory and review',
+      featureReviewBody:
+        'Spaced scheduling moves characters and vocabulary toward long-term recall.',
+      featurePracticeTitle: 'Drills and mock exams',
+      featurePracticeBody:
+        'HSK-style section practice timed closer to the real reference.',
+      featureRhythmTitle: 'Study data in 6 languages',
+      featureRhythmBody:
+        'Interface in English, Japanese, Korean, Malay, Thai, and Vietnamese — switch anytime.',
     },
     timeAge: {
       pageTitle: 'Time Age · Countdown',
@@ -218,6 +374,30 @@ export const messages = {
       feature4Title: 'Group sharing',
       feature4Body:
         'Share countdown events with friends. Create groups, invite members, and look forward to moments together.',
+      storeIosTitle: 'iOS download',
+      storeIosVersion: 'Latest version: {{v}}',
+      storeAndroidTitle: 'Android download',
+      storeAndroidVersion: 'Latest version: {{v}}',
+    },
+    screwWorkshop: {
+      pageTitle: 'Screw Workshop · Screw puzzles',
+      back: '← Home',
+      rangeTag: 'Puzzle · Restore · Relax',
+      heroName: 'Screw Workshop',
+      sloganMain: 'Unscrew, restore, take it slow.',
+      sloganSub: 'Screw puzzles that make you think, and a workshop waiting to be restored.',
+      sloganHint: 'No timers, no pressure — one level at a time.',
+      featuresHeading: 'Four ways to unwind',
+      featuresSub:
+        'Every level is a small brain teaser: read how the plates overlap, plan the removal order.',
+      feature1Title: 'Classic screw puzzles',
+      feature1Body: 'From woodwork to the master workshop, difficulty ramps up gently.',
+      feature2Title: 'Order is strategy',
+      feature2Body: 'Which screw first, which last — every move reshapes the board.',
+      feature3Title: 'Restore old machines',
+      feature3Body: 'Earn parts as you clear levels and bring vintage fans and clocks back to life.',
+      feature4Title: 'Daily tasks and challenges',
+      feature4Body: 'Fresh goals every day and a new challenge level daily.',
       storeIosTitle: 'iOS download',
       storeIosVersion: 'Latest version: {{v}}',
       storeAndroidTitle: 'Android download',
